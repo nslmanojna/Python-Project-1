@@ -1,0 +1,226 @@
+*************************************Python Code Practice**************************************************
+#1. Print a Simple Message
+#Write a Python program to display:Hello, World!
+print("Hello, world!")
+
+Output:
+Hello, world!
+
+#2. Print Your Name
+#Print your name on the screen.
+print("Manojna")
+
+Output:
+Manojna
+
+#3. Print Multiple Lines
+#Display the following:
+#Welcome to Python
+#Learning is Fun
+
+print("Welcome to Python")
+print("Learning is Fun")
+
+#Output:
+#Welcome to Python
+#Learning is Fun
+
+#4. Print Using Single and Double Quotes
+#Display two messages using single and double quotes.
+
+print("Python")
+print('Learning Python is Fun')
+
+#Output:
+#Python
+#Learning Python is Fun
+
+#5. Print a Number
+#Display the number 100.
+
+print(100)
+
+#Output:
+#100
+
+#6. Add Comments
+#Write a program with a comment and print a message.
+
+#This is a comment
+print("Python is easy to learn")
+
+#Output:
+#Python is easy to learn
+
+#7. Single-Line Comment
+#Use a single-line comment and display "Python".
+
+#Singile-line comment
+print("Python")
+
+#output:
+#Python
+
+#8. Multi-Line Comment
+#Use a multi-line comment and print a message.
+
+"""
+This is a
+multiline
+comment.
+"""
+print("Strings not assigned to a variable are ignored by python")
+
+#Output:
+#Strings not assigned to a variable are ignored by python
+
+#9.Create a Variable
+#Store your name in a variable and print it.
+name="Manojna"
+print(name)
+
+#Output:
+#Manojna
+
+#10. Create Multiple Variables
+#Store city and age and print them.
+city="Hyderabad"
+age=29
+print(city, age)
+print(city)
+print(age)
+print(city,"\n",age)
+#Print the two print staements in same line with end parameter
+print(city, end ='')
+print(age)
+#Give space in end parameter so that two prints statements, prints with some space in between.
+print(city, end =' ')
+print(age)
+#output:
+#Hyderabad 29
+#Hyderabad
+#29
+#Hyderabad 
+ #29
+#Hyderabad29
+#Hyderabad 29
+
+#11. Change Variable Value
+#Assign a value to a variable and later change it.
+
+x=100 #number value
+print(x)
+x=200
+print(x)#X value changed from 100 to 200
+
+#Output:
+#100
+#200
+
+#12. Multiple Variables in One Line
+#Assign values to three variables in one line.
+
+x,y,z = "Apple", "Mango", "Guava"
+print(x,y,z)
+
+#output:
+#Apple Mango Guava
+
+#13. Same Value to Multiple Variables
+#Assign the same value to three variables.
+x = y = z = 100
+print(x)
+print(y)
+print(z)
+
+#Output:
+#100
+#100
+#100
+
+#14. Print Variable with Text
+#Store a name and display: My name is Rahul
+
+name="Rahul"
+print("My name is " + name)
+print("My name is", name)
+
+#Output:
+#My name is Rahul
+#My name is Rahul
+
+#15. Concatenate Strings
+#Join first name and last name.
+first_name="John"
+last_name="Doe"
+
+print(first_name + " " + last_name)
+
+#Output:
+John Doe
+
+#16. Print Different Data Types
+#Print a string, integer, and float.
+name="Rahul"
+age=29
+salary=30000.75
+
+print(name)
+print(age)
+print(salary)
+
+#Output:
+#Rahul
+#29
+#30000.75
+
+#17. Output Using Comma Separator
+#Print student information.
+
+name="John"
+course="Python"
+fee=17000.00
+
+print("Name:", name, "Course:", course, "fee:", fee)
+
+#Output:
+#Name: John Course: Python fee: 17000.0
+
+#18. Output Using f-String
+#Display employee details using f-string.
+
+emp_id=101
+emp_name="Rahul"
+emp_salary=25000.75
+
+print("***Employee Details******")
+print(f"Employee Id: {emp_id}")
+print(f"Employee Name: {emp_name}")
+print(f"Employee Salary: {emp_salary}")
+
+#Output:
+#***Employee Details******
+#Employee Id: 101
+#Employee Name: Rahul
+#Employee Salary: 25000.75
+
+#19. Print Special Characters
+#Print quotation marks in output.
+
+print("My name is \"Manojna\"")
+
+#Output:
+#My name is "Manojna"
+
+#20. Mini Practice Program
+#Create variables for name, age, and city and print them in a formatted sentence.
+
+name="John"
+age=30
+city="Hyderabad"
+
+print(f"My name is {name}. I am {age} years old. I located in {city}")
+
+#Output:
+#My name is John. I am 30 years old. I located in Hyderabad
+
